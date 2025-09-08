@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "siteTitle": "Assassin’s Creed: Brotherhood — Fan Showcase",
+    "siteDescription": "Una landing inspirada en GTA VI, reimaginada en el mundo de Ezio y la Hermandad en Roma.",
+    "ogImage": "/assets/og/og-brotherhood.jpg"
+  },
+  "hero": {
+    "title": "Roma, Italia.",
+    "subtitle": "La Hermandad se alza entre sombras y mármol.",
+    "ctaPrimary": { "label": "Ver tráiler", "target": "#trailer" },
+    "ctaSecondary": { "label": "Explorar Roma", "target": "#locations" },
+    "tagline": "Forja tu leyenda junto a Ezio Auditore."
+  },
+  "trailer": {
+    "title": "Tráiler Cinemático",
+    "description": "Sumérgete en la conspiración de los Borgia y el despertar de la Hermandad.",
+    "videoSrc": "/media/trailer.mp4",
+    "poster": "/media/trailer-poster.jpg",
+    "captionsVtt": "/media/trailer.es.vtt",
+    "rewatchLabel": "Reproducir de nuevo"
+  },
+  "characters": {
+    "sectionTitle": "La Hermandad",
+    "cards": [
+      {
+        "name": "Ezio Auditore da Firenze",
+        "tagline": "“La hoja oculta es la voz del silencio.”",
+        "bio": "Maestro Asesino decidido a liberar Roma del yugo de los Borgia. Lidera, inspira y recluta.",
+        "image": "/assets/characters/ezio.png",
+        "quotes": [
+          "“Nada es verdad, todo está permitido.”",
+          "“Para la Hermandad.”"
+        ]
+      },
+      {
+        "name": "Niccolò Machiavelli",
+        "tagline": "“La libertad se planea con paciencia.”",
+        "bio": "Intelecto agudo y estratega político. Su pluma pesa tanto como una espada.",
+        "image": "/assets/characters/machiavelli.png",
+        "quotes": [
+          "“El fin es Roma libre.”"
+        ]
+      },
+      {
+        "name": "La Volpe",
+        "tagline": "“Las sombras ven lo que la luz ignora.”",
+        "bio": "Maestro de los ladrones. Información, disfraces y escapatorias imposibles.",
+        "image": "/assets/characters/lavolpe.png",
+        "quotes": [
+          "“Sigue la pista… y desaparece.”"
+        ]
+      },
+      {
+        "name": "Bartolomeo d’Alviano",
+        "tagline": "“Honor y acero.”",
+        "bio": "General feroz y aliado leal. Cuando Roma ruge, él embiste.",
+        "image": "/assets/characters/bartolomeo.png",
+        "quotes": [
+          "“Por la ciudad eterna.”"
+        ]
+      },
+      {
+        "name": "Claudia Auditore",
+        "tagline": "“Administrar es también combatir.”",
+        "bio": "Custodia del burdel y de los libros. Ordena la economía de la Hermandad.",
+        "image": "/assets/characters/claudia.png",
+        "quotes": [
+          "“Las cuentas claras sostienen espadas afiladas.”"
+        ]
+      },
+      {
+        "name": "Caterina Sforza",
+        "tagline": "“Ni Roma ni yo nos rendimos.”",
+        "bio": "Condesa guerrera; política astuta y fuego en el campo de batalla.",
+        "image": "/assets/characters/caterina.png",
+        "quotes": [
+          "“Desafía a quien te desafíe.”"
+        ]
+      }
+    ]
+  },
+  "locations": {
+    "sectionTitle": "Explora Roma",
+    "items": [
+      {
+        "name": "Coliseo",
+        "blurb": "Eco de gladiadores, atalaya perfecta para un Asesino.",
+        "image": "/assets/locations/coliseo.jpg",
+        "cta": { "label": "Ver más", "target": "/rome/coliseo" }
+      },
+      {
+        "name": "Castel Sant’Angelo",
+        "blurb": "Fortaleza papal, secretos bajo piedra y oro.",
+        "image": "/assets/locations/castel-santangelo.jpg",
+        "cta": { "label": "Ver más", "target": "/rome/castel" }
+      },
+      {
+        "name": "Foro Romano",
+        "blurb": "Ruinas que susurran tramas antiguas.",
+        "image": "/assets/locations/foro.jpg",
+        "cta": { "label": "Ver más", "target": "/rome/foro" }
+      },
+      {
+        "name": "Campidoglio",
+        "blurb": "Escalinatas, estatuas y la ciudad a tus pies.",
+        "image": "/assets/locations/campidoglio.jpg",
+        "cta": { "label": "Ver más", "target": "/rome/campidoglio" }
+      },
+      {
+        "name": "Trastevere",
+        "blurb": "Callejones y tejados perfectos para el parkour.",
+        "image": "/assets/locations/trastevere.jpg",
+        "cta": { "label": "Ver más", "target": "/rome/trastevere" }
+      }
+    ]
+  },
+  "features": {
+    "sectionTitle": "Mecánicas y Hermandad",
+    "bullets": [
+      { "icon": "brotherhood", "title": "Recluta y dirige", "text": "Envía a tus Asesinos a misiones o llámalos en combate." },
+      { "icon": "parkour", "title": "Parkour en Roma", "text": "Cúpulas, andamios y tejados: el mapa es tu herramienta." },
+      { "icon": "weapons", "title": "Arsenal oculto", "text": "Hoja oculta, ballesta, venenos y bombas artesanales." },
+      { "icon": "guilds", "title": "Gremios y mejoras", "text": "Inviertes en gremios, desbloqueas ventajas y estética." }
+    ]
+  },
+  "footer": {
+    "disclaimer": "Fan project sin fines comerciales. Assassin’s Creed es marca registrada de Ubisoft.",
+    "links": [
+      { "label": "Descargar Fan Kit", "href": "https://www.ubisoft.com/en-us/game/assassins-creed/publishing" },
+      { "label": "Ubisoft Press Center", "href": "https://www.ubisoft.com/en-us/company/press" }
+    ]
+  }
+}
